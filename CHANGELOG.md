@@ -1,6 +1,6 @@
 # Changelog
 
-## Beta 1.0.1 (build 101) — 2026-12-14
+## Beta 1.0.3 (build 103) — 2026-12-14
 
 - Activating a Set Spell or Trap: its glow now lights the card's own zone, no longer turned sideways like a Defense Position monster.
 - Fewer "Chain a card?" stops: cards that can be activated almost any time (Graceful Dice, Skull Dice, Waboku, Scapegoat, Reinforcements, Rush Recklessly...) no longer stop the duel at every phase and summon. You are still asked when it matters: in response to a card, around attacks and at the card's own timings.
