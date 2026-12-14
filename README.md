@@ -1,4 +1,4 @@
-# Yu-Gi-Oh! The Power of Unity — updates
+# Yu-Gi-Oh! The Power of Unity
 
 Unofficial fan project. Yu-Gi-Oh! is a trademark of Shueisha and Konami.
 
