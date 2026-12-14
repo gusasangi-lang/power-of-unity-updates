@@ -1,7 +1,32 @@
 {
  "format": 1,
- "latest": {"version": "Beta 1.0", "build": 100, "date": "2026-12-14", "notes": "First Beta release."},
+ "latest": {
+  "version": "Beta 1.0.1",
+  "build": 101,
+  "date": "2026-12-14",
+  "notes": "Activation glow of Set Spells/Traps fixed; fewer \"Chain a card?\" stops."
+ },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
- "pc": {"patches": []},
- "android": {"patches": []}
+ "pc": {
+  "patches": [
+   {
+    "base": 100,
+    "build": 101,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-101-from-100.pck",
+    "size": 168512,
+    "sha256": "170cfbbfea066b234d2bd5603234442010aa2e4a22a8cb1733fd505d76c0cc4d"
+   }
+  ]
+ },
+ "android": {
+  "patches": [
+   {
+    "base": 100,
+    "build": 101,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-101-from-100.pck",
+    "size": 168512,
+    "sha256": "46a18606e2eecf833b943d39169ddf5c10664b1592d01dfd2e438c2546b454e2"
+   }
+  ]
+ }
 }
