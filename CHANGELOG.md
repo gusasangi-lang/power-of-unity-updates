@@ -1,9 +1,23 @@
 # Changelog
 
+## Beta 1.0.4 (build 104) — 2026-12-15
+
+- One update with everything from Beta 1.0.1, 1.0.2 and 1.0.3, for every install: the opponent's Fusion Deck faces the opponent, starter deck card pictures, drop-down lists that scroll with a swipe on phones, re-translated Lithuanian, Polish and Russian card texts, the Set Spell/Trap glow fix and fewer "Chain a card?" stops.
+
 ## Beta 1.0.3 (build 103) — 2026-12-14
 
 - Activating a Set Spell or Trap: its glow now lights the card's own zone, no longer turned sideways like a Defense Position monster.
 - Fewer "Chain a card?" stops: cards that can be activated almost any time (Graceful Dice, Skull Dice, Waboku, Scapegoat, Reinforcements, Rush Recklessly...) no longer stop the duel at every phase and summon. You are still asked when it matters: in response to a card, around attacks and at the card's own timings.
+
+## Beta 1.0.2 (build 102) — 2026-12-14
+
+- Lithuanian, Polish and Russian: the card texts of the Classic card pool are translated again, with the correct rules wording and the menus' terms; card names stay in English, as in the English texts.
+- Choosing a starter deck shows the deck's cards as pictures; tap one to see it big with its text, and ◀ ▶ to go through the deck.
+- Phones and tablets: swiping an open drop-down list (such as the language list in Options) scrolls it instead of picking an entry.
+
+## Beta 1.0.1 (build 101) — 2026-12-14
+
+- The opponent's Fusion Deck now always faces the opponent, like their Deck, whatever the "opponent's cards" option says.
 
 ## Beta 1.0 (build 100) — 2026-12-14
 

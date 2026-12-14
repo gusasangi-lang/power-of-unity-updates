@@ -1,20 +1,27 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.3",
-  "build": 103,
-  "date": "2026-12-14",
-  "notes": "Activation glow of Set Spells/Traps fixed; fewer \"Chain a card?\" stops."
+  "version": "Beta 1.0.4",
+  "build": 104,
+  "date": "2026-12-15",
+  "notes": "Everything from 1.0.1, 1.0.2 and 1.0.3 in one update: Fusion Deck facing, starter deck pictures, swipe-scrolling drop-downs on phones, new lt/pl/ru card texts, Set Spell/Trap glow fix, fewer \"Chain a card?\" stops."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
     "base": 100,
-    "build": 103,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-103-from-100.pck",
-    "size": 168512,
-    "sha256": "167b1dc43acf68551864493b47e9a43fa42951f24b91f0ca498226fc42ee132e"
+    "build": 104,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-104-from-100.pck",
+    "size": 20941632,
+    "sha256": "df47331e690029da34580095fff309fe70c6909cd1f6660ef02fa01a4820f67a"
+   },
+   {
+    "base": 102,
+    "build": 104,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-104-from-102.pck",
+    "size": 183200,
+    "sha256": "5b0884d0d6c9d8b94c775e95735c06b31733b089eea7856ae79ce70af8887bb3"
    }
   ]
  },
@@ -22,10 +29,17 @@
   "patches": [
    {
     "base": 100,
-    "build": 103,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-103-from-100.pck",
-    "size": 163456,
-    "sha256": "59455f40a845f1970b3f229e715221e51b6e672e838d82c7701f89f51b486daa"
+    "build": 104,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-104-from-100.pck",
+    "size": 20936576,
+    "sha256": "38f2e459d1f29535c65e41686e16ff7034ab31bcd199c9eb55910a3e963e987c"
+   },
+   {
+    "base": 102,
+    "build": 104,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-104-from-102.pck",
+    "size": 178144,
+    "sha256": "608a9082378dd1e9451a40fcfabfadcda8deb1bfe5cf769120a5b9d8db322ff0"
    }
   ]
  }
