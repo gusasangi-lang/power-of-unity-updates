@@ -6,9 +6,9 @@ This repository hosts the **in-game updates** of The Power of Unity (PC and Andr
 changelog. The game itself checks here and downloads small updates by itself:
 main menu > the version in the bottom-left corner (What's New), or Options > Game version.
 
-- `manifest.json` in the newest [release](../../releases/latest) tells the game which version is
+- `manifest.json` tells the game which version is
   newest and where its update file is.
-- Update files only contain the parts of the game that changed. The full game is not
+- Update files (`files/`) only contain the parts of the game that changed. The full game is not
   hosted here.
 - [CHANGELOG.md](CHANGELOG.md) lists what changed in each version.
 - Found a bug? Use **Report a bug** on the game's main menu, or open an
