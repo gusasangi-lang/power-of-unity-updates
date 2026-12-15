@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.6 (build 106) — 2026-12-15
+
+- Opponents move up a tier more slowly, so you meet their Tier 1 decks properly: 10 wins for Tier 2, then 20, 30 and 40 more for Tiers 3, 4 and 5 (100 in all). A Match win counts as 3.
+
 ## Beta 1.0.5 (build 105) — 2026-12-15
 
 - Opponent tiers now show each deck's real strength, measured in duels, and your own deck's stars use the same scale.
