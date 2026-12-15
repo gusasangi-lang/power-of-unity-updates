@@ -1,27 +1,27 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.4",
-  "build": 104,
+  "version": "Beta 1.0.5",
+  "build": 105,
   "date": "2026-12-15",
-  "notes": "Everything from 1.0.1, 1.0.2 and 1.0.3 in one update: Fusion Deck facing, starter deck pictures, swipe-scrolling drop-downs on phones, new lt/pl/ru card texts, Set Spell/Trap glow fix, fewer \"Chain a card?\" stops."
+  "notes": "Beta 1.0.5: every opponent has decks at every tier, stars from real duels, rewards that follow the tier you beat, rebalanced starters, and a computer that reads card effects."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
     "base": 100,
-    "build": 104,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-104-from-100.pck",
-    "size": 20941632,
-    "sha256": "df47331e690029da34580095fff309fe70c6909cd1f6660ef02fa01a4820f67a"
+    "build": 105,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-105-from-100.pck",
+    "size": 24509088,
+    "sha256": "78e2a11cb76b6e5f2f03a14c42092c26523974f7a42e392acc80dc56d7d93ae5"
    },
    {
     "base": 102,
-    "build": 104,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-104-from-102.pck",
-    "size": 183200,
-    "sha256": "5b0884d0d6c9d8b94c775e95735c06b31733b089eea7856ae79ce70af8887bb3"
+    "build": 105,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-105-from-102.pck",
+    "size": 4282240,
+    "sha256": "5ee448bfc5aefd22d2ec878508fee54c2dbd1a917fd4ee4201f71ca48a47d031"
    }
   ]
  },
@@ -29,17 +29,17 @@
   "patches": [
    {
     "base": 100,
-    "build": 104,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-104-from-100.pck",
-    "size": 20936576,
-    "sha256": "38f2e459d1f29535c65e41686e16ff7034ab31bcd199c9eb55910a3e963e987c"
+    "build": 105,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-105-from-100.pck",
+    "size": 24502048,
+    "sha256": "32a4076b55309d06ecddb031771820f4eb6999465d1bcf2d8736c2d1569c1c88"
    },
    {
     "base": 102,
-    "build": 104,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-104-from-102.pck",
-    "size": 178144,
-    "sha256": "608a9082378dd1e9451a40fcfabfadcda8deb1bfe5cf769120a5b9d8db322ff0"
+    "build": 105,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-105-from-102.pck",
+    "size": 4275200,
+    "sha256": "6ad42f81fa1b2f4561f81e480bd35701f9dca78de6743448e999d566d3c2eeb8"
    }
   ]
  }
