@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.8 (build 108) — 2026-12-16
+
+Full release: Android needs the new APK (the duel engine changed); PC installs get it as an update, and the new Windows DLL comes with the full download.
+
+- Fixed a duel that froze for good when a stolen trap monster had to go back to its owner while all their Spell & Trap Zones were full.
+- Deck editor on phones: slimmer buttons above the card, so Back to menu always fits.
+- Import is green and Export red in the deck editor and the Card Maker.
+
 ## Beta 1.0.7 (build 107) — 2026-12-16
 
 - A starter deck for every character when you make a profile.
