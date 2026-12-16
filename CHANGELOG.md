@@ -1,5 +1,29 @@
 # Changelog
 
+## Beta 1.0.9 (build 109) — 2026-12-16
+
+Update for builds 108, 100 and 102 on PC, and for build 108 on Android (older Android installs need the full download).
+
+- Battle City's third act is now the Battle City Finals: a short tournament (Round 1, Quarter-final, Semi-final, Final) where every opponent is an Arcade duelist.
+- 73 new passive items, 100 in all, each with its own picture: see them in the Journey box on the map and with the Passive items button in duels.
+- Battle City: start with Odion, Jaden, Yubel, Zane or Alexis too, or pick Random duelist; the deck built around a random monster is now called the Wildcard deck.
+- Battle City map: clearer climb info with coloured tiles and icons.
+- Battle City: a cleaner shop, with your DP in the corner, Cards and Passive items sections, coin price tags and the card picture in the info panel; tap or hover a passive item to read it there.
+- Battle City: tidier victory windows (+DP with the coin, and an elite's passive item with its picture), pictures on the Mystery, Treasure and new-act windows, and the card picture at rest sites.
+- Shadow Realm Ascent is now called Battle City. Its wins also count towards the duelist's tier, and beaten duelists are crossed out on the map.
+- Effects that place a card let you pick the zone on the board.
+- Tribute Summons say how many monsters to Tribute, and Cancel takes the Summon back.
+- The Graveyard shows a milled card only once it lands there; cards going from the Graveyard back to the Deck fly there and turn face-down.
+- Attacks are marked in red only, turned with the target's position; chain sparks fit the card.
+- Final Countdown shows the turns left, and the computer no longer activates a second copy.
+- A short note says why a card can't be used right now.
+- Match and Marathon give 100 XP per duel won. After a duel, or when you leave the Collection, Deck Editor or Profile, you are back on the first menu page.
+- Random opponent: wins count for the duelist drawn.
+- Starter decks leave out their character's aces. The Magician of Black Chaos Spellcaster decks moved from Pegasus to Yugi.
+- Options > Testing: All modes opens every mode, separate from the card unlocks.
+- Fixes: the deck list no longer squeezes while scrolling; Yugi's closed-mouth line no longer shows while he talks.
+- Battle City: a tidier deck selection page.
+
 ## Beta 1.0.8 (build 108) — 2026-12-16
 
 Full release: Android needs the new APK (the duel engine changed); PC installs get it as an update, and the new Windows DLL comes with the full download.

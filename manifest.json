@@ -1,31 +1,46 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.8",
-  "build": 108,
+  "version": "Beta 1.0.9",
+  "build": 109,
   "date": "2026-12-16",
-  "notes": "Beta 1.0.8: full release. Fixes a duel freeze with stolen trap monsters (new Windows DLL and Android app), slimmer deck editor buttons on phones, and green Import / red Export buttons. Android needs the new APK."
+  "notes": "Beta 1.0.9: Battle City Finals act, 100 passive items with pictures, new starting decks, a cleaner Battle City map, shop and victory windows, board zone picker, Tribute notices, Graveyard and to-Deck animations, and fixes."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
+    "base": 108,
+    "build": 109,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-109-from-108.pck",
+    "size": 6870368,
+    "sha256": "713d0c729ad9bbf9d62d1ee09854c61617fc7b6acc286f07fa65cd60d4fc971d"
+   },
+   {
     "base": 100,
-    "build": 108,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-108-from-100.pck",
-    "size": 25450176,
-    "sha256": "2f5d2a2d2995325221525fce6661dae3ae4c5cf29323d08e69bfab115c9dc146"
+    "build": 109,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-109-from-100.pck",
+    "size": 29719232,
+    "sha256": "6c3831a39d6070c10d55965d10f9650d9d1694f01b7b5d0644021e5a59738f43"
    },
    {
     "base": 102,
-    "build": 108,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-108-from-102.pck",
-    "size": 5253984,
-    "sha256": "1cbbb0da45c1dfd0e6c1bf9ae4f788ce4b5be4c28f5886780be387fdfb9e1b6f"
+    "build": 109,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-109-from-102.pck",
+    "size": 9499968,
+    "sha256": "464dc7af2ded642e7bd797dad9477d57ade25e2e10124b637339ef722164598d"
    }
   ]
  },
  "android": {
-  "patches": []
+  "patches": [
+   {
+    "base": 108,
+    "build": 109,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-109-from-108.pck",
+    "size": 6854720,
+    "sha256": "8ac645107fb0f19113ca7ac311c800788d1d64a3b146a64e353796d88804c815"
+   }
+  ]
  }
 }
