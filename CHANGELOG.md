@@ -1,5 +1,28 @@
 # Changelog
 
+## Beta 1.0.7 (build 107) — 2026-12-16
+
+- A starter deck for every character when you make a profile.
+- New decks in each character's own style for every opponent, at tiers 2 to 5.
+- Arcade: play any tier you have reached against an opponent.
+- Signature card: your own card with its voice and picture when you summon it.
+- Custom Battle moved to the Simulator (Duel vs AI) with every deck open: both decks side by side, filters, new decks for you or the AI, and more duel rules.
+- Options: “All cards in the pools” also opens every opponent tier and Shadow Realm Ascent.
+- Shadow Realm Ascent: look through a starter deck before you pick it, or climb with a new random deck built around one monster.
+- Shadow Realm Ascent: three acts with three bosses, tag duels from the second act, and an endless climb after your first win.
+- Shadow Realm Ascent: 10 ascension levels; each win opens the next one.
+- Shadow Realm Ascent: earn Duelist Points and spend them in shops on cards, passive items, a card removal or new wares.
+- Shadow Realm Ascent: 27 passive items, 26 Mysteries and 10 kinds of treasure; bosses drop rare cards and passive items.
+- Shadow Realm Ascent: no deck size limits, the random deck's theme stays hidden, and map portraits stay inside their plates.
+- Simulator: its card pool is now in Options; the other settings are on the side panel of each Simulator duel.
+- The Battle Phase can be entered with nothing to attack.
+- The opponent's face-down Fusion Deck can no longer be opened.
+- Phones: an up-and-down swipe scrolls every list.
+- Back and Esc work in every language.
+- Card texts leave out Synchro, Xyz, Pendulum and Link parts; the Extended Original pool gains Tuners and more cards.
+- Cards whose text was changed for the game's card pool say so at the end of their text.
+- Clearer duel menus.
+
 ## Beta 1.0.6 (build 106) — 2026-12-15
 
 - Opponents move up a tier more slowly, so you meet their Tier 1 decks properly: 10 wins for Tier 2, then 20, 30 and 40 more for Tiers 3, 4 and 5 (100 in all). A Match win counts as 3.

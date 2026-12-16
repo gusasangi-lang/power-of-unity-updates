@@ -1,27 +1,27 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.6",
-  "build": 106,
-  "date": "2026-12-15",
-  "notes": "Beta 1.0.6: opponents move up a tier more slowly (10 wins for Tier 2, 100 for Tier 5), so their Tier 1 decks are met properly."
+  "version": "Beta 1.0.7",
+  "build": 107,
+  "date": "2026-12-16",
+  "notes": "Beta 1.0.7: Shadow Realm Ascent grows into three acts with bosses, tag duels, shops, passive items, ascension levels and an endless climb; Custom Battle moves to the Simulator; starter decks for every character; trimmed card texts are marked."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
     "base": 100,
-    "build": 106,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-106-from-100.pck",
-    "size": 24512288,
-    "sha256": "b06c889ab1f0778595f0eaadef79111bdb7f81b10eef138510108fb9e4b4083e"
+    "build": 107,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-107-from-100.pck",
+    "size": 25468864,
+    "sha256": "ac3f29515181b37ef33ce4669be107d1c38cb41138cfabe67527098f26a2249a"
    },
    {
     "base": 102,
-    "build": 106,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-106-from-102.pck",
-    "size": 4285440,
-    "sha256": "f4b00abcf078e370c6fad0d8a2c2cc4c2003f4bf6bd6d0b602dfb404e397aa3d"
+    "build": 107,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-107-from-102.pck",
+    "size": 5249632,
+    "sha256": "0b51932aed8c23bf502fb5310a1e3072b7b082b030d6af52a55eb47045f97c38"
    }
   ]
  },
@@ -29,17 +29,17 @@
   "patches": [
    {
     "base": 100,
-    "build": 106,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-106-from-100.pck",
-    "size": 24505216,
-    "sha256": "0e1061e3eeebaa280d3579e1e0b100fa7ce772d51e714401d65ee08c323fa791"
+    "build": 107,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-107-from-100.pck",
+    "size": 25468928,
+    "sha256": "a6c22456afbf377c9008f4330c2ef4d28ba51b1ea5247dcb41f538d368c4d111"
    },
    {
     "base": 102,
-    "build": 106,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-106-from-102.pck",
-    "size": 4278368,
-    "sha256": "ce5e4762aef19693c426c363ab909b09a6e20d1e099b4370507c6d8fa6390038"
+    "build": 107,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-107-from-102.pck",
+    "size": 5249696,
+    "sha256": "273f21ae330f6109908ea0a778784d34040bc82624bee55e7da94447d6aa2bc0"
    }
   ]
  }
