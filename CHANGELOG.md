@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.12 (build 112) - 2026-12-17
+
+- The Tutorial is now on the main menu, with the game tour in it.
+- Picking cards in Colosseum and Battle City is easier on phones.
+- Modes no longer give XP.
+- Bug fixes.
+
 ## Beta 1.0.11 (build 111) - 2026-12-17
 
 - New mode: Colosseum. Draft a deck and duel for card packs.
