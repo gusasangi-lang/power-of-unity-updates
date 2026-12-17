@@ -1,59 +1,73 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.10",
-  "build": 110,
+  "version": "Beta 1.0.11",
+  "build": 111,
   "date": "2026-12-17",
-  "notes": "Clearer Scenario Lab, a guided tour of the menus in the tutorial, and pages that fit every phone screen."
+  "notes": "New mode: Colosseum. Draft a deck and duel for card packs. Battle City now pays card packs too. More cards in the Extended Original card pool."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
+    "base": 110,
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-111-from-110.pck",
+    "size": 2204224,
+    "sha256": "e900fe07e34d12d049d0b4cecf2b56ad4ea0150d850bc0a3990eef2aad2b98f6"
+   },
+   {
     "base": 109,
-    "build": 110,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-109.pck",
-    "size": 2026208,
-    "sha256": "36332bcb6661c9a5736d674f80bbc5edc7582a42ed8e5658d6d6fa417800ef6b"
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-111-from-109.pck",
+    "size": 2510528,
+    "sha256": "16bd6cc05af159fcfe494760658c3df97d775728221ba352564d33e8a98dd222"
    },
    {
     "base": 108,
-    "build": 110,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-108.pck",
-    "size": 7056320,
-    "sha256": "00b47b5e3c8bcdcb2cd2b025fca0bd473c117aee9eb6edabd67cd05b153138f9"
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-111-from-108.pck",
+    "size": 7294688,
+    "sha256": "b1326e68374f6d3362900d0ebb08416d28cda0aa38fa6f3e53bd2789aa39d4da"
    },
    {
     "base": 100,
-    "build": 110,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-100.pck",
-    "size": 29859040,
-    "sha256": "5ba22941a7fb3e9ec2461beece2eb940b6284fc59ff2116218f2118ac28c7186"
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-111-from-100.pck",
+    "size": 29972960,
+    "sha256": "e20daff08684784fef0d61c5894d02cf873893d6d71193d709b6b562a931d1b4"
    },
    {
     "base": 102,
-    "build": 110,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-102.pck",
-    "size": 9647168,
-    "sha256": "4c2b89f4fb4eeb7362a96387c7ba27e38703f743359953e926de0ceb47de0501"
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-111-from-102.pck",
+    "size": 9753728,
+    "sha256": "ce3945358b154b4e86f8386e866d1b61fb12ffafad7015bcaaab0562bac0a632"
    }
   ]
  },
  "android": {
   "patches": [
    {
+    "base": 110,
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-111-from-110.pck",
+    "size": 2204224,
+    "sha256": "b027ac3e92a3137b9668e6b3bc1f00efa72793d8fb48c58ab4e321780ca1cac7"
+   },
+   {
     "base": 109,
-    "build": 110,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-110-from-109.pck",
-    "size": 2026208,
-    "sha256": "107c1acad33239139d2de380943028efbda4386adbc466cd8747e5661a265f0b"
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-111-from-109.pck",
+    "size": 2510528,
+    "sha256": "65b1fdb7c3a44719067c959a5acdd9a407f8e692d9739bf671977717c62fe309"
    },
    {
     "base": 108,
-    "build": 110,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-110-from-108.pck",
-    "size": 7040576,
-    "sha256": "329f3242ec8d75fda64ba376afda5cc8057a1093eaf8ae927c387fd81b91aec5"
+    "build": 111,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-111-from-108.pck",
+    "size": 7279072,
+    "sha256": "d48584dd96e0caca8ff0b495fab9cde0a149c23bf7792dbde2176315681471c7"
    }
   ]
  }

@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.11 (build 111) - 2026-12-17
+
+- New mode: Colosseum. Draft a deck and duel for card packs.
+- Battle City now pays card packs too.
+- More cards in the Extended Original card pool.
+
 ## Beta 1.0.10 (build 110) — 2026-12-17
 
 Update for builds 109, 108, 100 and 102 on PC, and for builds 109 and 108 on Android (older Android installs need the full download).
