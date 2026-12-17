@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.14 (build 114) - 2026-12-17
+
+- Every Field Spell now has its own board.
+- A new painted arena for every duelist.
+
 ## Beta 1.0.13 (build 113) - 2026-12-17
 
 - New boards for more Field Spells, and new arenas.
