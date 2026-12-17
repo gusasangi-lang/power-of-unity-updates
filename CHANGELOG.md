@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.13 (build 113) - 2026-12-17
+
+- New boards for more Field Spells, and new arenas.
+- Menus fit better on phones.
+
 ## Beta 1.0.12 (build 112) - 2026-12-17
 
 - The Tutorial is now on the main menu, with the game tour in it.
