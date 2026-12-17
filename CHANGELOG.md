@@ -1,5 +1,14 @@
 # Changelog
 
+## Beta 1.0.10 (build 110) — 2026-12-17
+
+Update for builds 109, 108, 100 and 102 on PC, and for builds 109 and 108 on Android (older Android installs need the full download).
+
+- Phones: every page now fits the screen and sits in the middle, whatever the phone's shape. Nothing is cut off any more.
+- Scenario Lab rebuilt to be easy to read: the board is drawn like the duel field. Pick a place, pick a card, press Add card.
+- Tutorial, part two: after the duel, a guided tour shows how the Deck Editor, the Simulator, the Scenario Lab and your Profile work, with the explained part lit up. Also in Arcade > Single Player > Game Tour.
+- Every part of the tutorial can be skipped at any time: Skip the duel, Skip this part, or jump straight to a part of the tour.
+
 ## Beta 1.0.9 (build 109) — 2026-12-16
 
 Update for builds 108, 100 and 102 on PC, and for build 108 on Android (older Android installs need the full download).

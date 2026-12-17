@@ -1,45 +1,59 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.9",
-  "build": 109,
-  "date": "2026-12-16",
-  "notes": "Beta 1.0.9: Battle City Finals act, 100 passive items with pictures, new starting decks, a cleaner Battle City map, shop and victory windows, board zone picker, Tribute notices, Graveyard and to-Deck animations, and fixes."
+  "version": "Beta 1.0.10",
+  "build": 110,
+  "date": "2026-12-17",
+  "notes": "Clearer Scenario Lab, a guided tour of the menus in the tutorial, and pages that fit every phone screen."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
+    "base": 109,
+    "build": 110,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-109.pck",
+    "size": 2026208,
+    "sha256": "36332bcb6661c9a5736d674f80bbc5edc7582a42ed8e5658d6d6fa417800ef6b"
+   },
+   {
     "base": 108,
-    "build": 109,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-109-from-108.pck",
-    "size": 6870368,
-    "sha256": "713d0c729ad9bbf9d62d1ee09854c61617fc7b6acc286f07fa65cd60d4fc971d"
+    "build": 110,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-108.pck",
+    "size": 7056320,
+    "sha256": "00b47b5e3c8bcdcb2cd2b025fca0bd473c117aee9eb6edabd67cd05b153138f9"
    },
    {
     "base": 100,
-    "build": 109,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-109-from-100.pck",
-    "size": 29719232,
-    "sha256": "6c3831a39d6070c10d55965d10f9650d9d1694f01b7b5d0644021e5a59738f43"
+    "build": 110,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-100.pck",
+    "size": 29859040,
+    "sha256": "5ba22941a7fb3e9ec2461beece2eb940b6284fc59ff2116218f2118ac28c7186"
    },
    {
     "base": 102,
-    "build": 109,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-109-from-102.pck",
-    "size": 9499968,
-    "sha256": "464dc7af2ded642e7bd797dad9477d57ade25e2e10124b637339ef722164598d"
+    "build": 110,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-110-from-102.pck",
+    "size": 9647168,
+    "sha256": "4c2b89f4fb4eeb7362a96387c7ba27e38703f743359953e926de0ceb47de0501"
    }
   ]
  },
  "android": {
   "patches": [
    {
+    "base": 109,
+    "build": 110,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-110-from-109.pck",
+    "size": 2026208,
+    "sha256": "107c1acad33239139d2de380943028efbda4386adbc466cd8747e5661a265f0b"
+   },
+   {
     "base": 108,
-    "build": 109,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-109-from-108.pck",
-    "size": 6854720,
-    "sha256": "8ac645107fb0f19113ca7ac311c800788d1d64a3b146a64e353796d88804c815"
+    "build": 110,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-110-from-108.pck",
+    "size": 7040576,
+    "sha256": "329f3242ec8d75fda64ba376afda5cc8057a1093eaf8ae927c387fd81b91aec5"
    }
   ]
  }
