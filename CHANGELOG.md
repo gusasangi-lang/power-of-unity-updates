@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.17 (build 117) - 2026-12-18
+
+- Fixed duelist reactions looking broken on phones.
+- Fixed hands flickering when both players throw away their hands and draw new cards.
+
 ## Beta 1.0.16 (build 116) - 2026-12-18
 
 - Pinch with two fingers to zoom the duel screen on phones and tablets; move around with two fingers.
