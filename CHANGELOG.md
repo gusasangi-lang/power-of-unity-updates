@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.16 (build 116) - 2026-12-18
+
+- Pinch with two fingers to zoom the duel screen on phones and tablets; move around with two fingers.
+
 ## Beta 1.0.15 (build 115) - 2026-12-18
 
 - Cards destroyed together now break all at once.
