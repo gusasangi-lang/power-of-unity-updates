@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.15 (build 115) - 2026-12-18
+
+- Cards destroyed together now break all at once.
+- Fixed cards turning black on phones.
+- Battle City: every room you passed is crossed out on the map.
+- The turn line in the Battle Log stays on one line.
+
 ## Beta 1.0.14 (build 114) - 2026-12-17
 
 - Every Field Spell now has its own board.
