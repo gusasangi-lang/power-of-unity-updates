@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.19 (build 119) - 2026-12-19
+
+- The Android version runs smoother: card pictures load much faster.
+- Summoning, Setting, Tributing, attacking, activating cards and shuffling the Deck now look and play like in the original games, sized to this game's cards.
+- Destroyed cards explode and go to the Graveyard with the original games' timing, and no longer reappear for a moment afterwards.
+- Cards played in the last moves of a duel no longer stay invisible on the field.
+
 ## Beta 1.0.18 (build 118) - 2026-12-19
 
 - Destroyed cards now break first and then go to the Graveyard, as in the original games.
