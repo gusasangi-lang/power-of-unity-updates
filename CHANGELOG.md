@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.20 (build 120) - 2026-12-19
+
+- The Simulator is easier to use: one chain button with three settings, a quicker card list with more ways to search, and Test Hand right in the Deck Editor.
+- Duel vs AI has a simpler setup screen: pick your deck, the opponent and its deck.
+- The Card Maker fits phone screens, and its effect check is easier to read.
+
 ## Beta 1.0.19 (build 119) - 2026-12-19
 
 - The Android version runs smoother: card pictures load much faster.
