@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.18 (build 118) - 2026-12-19
+
+- Destroyed cards now break first and then go to the Graveyard, as in the original games.
+
 ## Beta 1.0.17 (build 117) - 2026-12-18
 
 - Fixed duelist reactions looking broken on phones.
