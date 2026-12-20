@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.24 (build 124) - 2026-12-20
+
+- New main menu art.
+- Special wins play their own scenes from the original games.
+- A card that wins the whole Match now ends the Match.
+
 ## Beta 1.0.23 (build 123) - 2026-12-20
 
 - New main menu art.
