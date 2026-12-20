@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.23 (build 123) - 2026-12-20
+
+- New main menu art.
+- Match and Marathon duels show a score board from the original games, with markers for each opponent.
+- Duel animations closer to the original games: cards destroyed by effects break apart, summoned monsters appear more smoothly and damage is easier to follow.
+
 ## Beta 1.0.22 (build 122) - 2026-12-20
 
 - Simpler touch controls: the action list shows just the actions, and cards with only one action, like attacking, play on a second tap without a list.

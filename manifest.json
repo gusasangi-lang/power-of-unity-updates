@@ -1,227 +1,157 @@
 {
  "format": 1,
  "latest": {
-  "version": "Beta 1.0.22",
-  "build": 122,
+  "version": "Beta 1.0.23",
+  "build": 123,
   "date": "2026-12-20",
-  "notes": "Simpler touch controls: the action list shows just the actions, and cards with only one action, like attacking, play on a second tap without a list."
+  "notes": "New main menu art. Match and Marathon duels show a score board from the original games, and duel animations are closer to the originals."
  },
  "page": "https://github.com/gusasangi-lang/power-of-unity-updates",
  "pc": {
   "patches": [
    {
-    "base": 108,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-108.pck",
-    "size": 101232576,
-    "sha256": "70775e2cc1479d1c2d0d661415399cd14acc4875df85db12d3d333389dd59527"
-   },
-   {
-    "base": 109,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-109.pck",
-    "size": 96778784,
-    "sha256": "bb6f4d980d3c1d93cb927da99b5fddd06cbe4c9ee79419c77b4835989a7f5801"
-   },
-   {
-    "base": 110,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-110.pck",
-    "size": 96737856,
-    "sha256": "001777e12b008b8fccd0b93c6c83b46706c2ca84b2ff1382e62046d5c8d65570"
-   },
-   {
-    "base": 111,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-111.pck",
-    "size": 96612704,
-    "sha256": "4aa95295ba27fede66b947c0eb1b1517feb0b5c2e38e9f9c7dd75df64712ac7e"
-   },
-   {
-    "base": 112,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-112.pck",
-    "size": 96551744,
-    "sha256": "8d74bbfc63b3c5634b621a294b416c2149de550539080b2d3a278f4627cb1c08"
-   },
-   {
     "base": 113,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-113.pck",
-    "size": 83673568,
-    "sha256": "bd98355eabbc1aad6b1134a33ff451c0b8e4d768bffac8ec90f2c88b838f18de"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-113.pck",
+    "size": 102590304,
+    "sha256": "941635fed3082c38ce6f6a36095b9985ae94f099ee96436391758c26a5a7d736"
    },
    {
     "base": 114,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-114.pck",
-    "size": 11522848,
-    "sha256": "e686cde1109e404b199fe544b3599005e6fd667102f9aa91608c8dddc8704d46"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-114.pck",
+    "size": 30439584,
+    "sha256": "f3190e9732dd60d5e8c03add7559fdb124315e18ba7765b335fca6b39db0dffb"
    },
    {
     "base": 115,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-115.pck",
-    "size": 11433056,
-    "sha256": "d3672fa7cf339eb869350513ad24bbac2abaf72a058df7035bf6230a77e09bef"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-115.pck",
+    "size": 30349792,
+    "sha256": "96959cbba818f11d39203cc48ab7590ba08fe8a9b1b9e36b69f7f33806ad5301"
    },
    {
     "base": 116,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-116.pck",
-    "size": 11424896,
-    "sha256": "c34cdd2d0b34b2df6c1c13eb8e5a8e79d74fab90201d6ff4e9ff6f6ae18b359e"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-116.pck",
+    "size": 30341600,
+    "sha256": "c1989a0c30302942486ccffa8177671ffb395911ab81baf59d8925f920e7ba8c"
    },
    {
     "base": 117,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-117.pck",
-    "size": 11424896,
-    "sha256": "8ee90935f2bae1583eec01590134c9709c1f084a75ad1264992d99c085f29c31"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-117.pck",
+    "size": 30341600,
+    "sha256": "aa995dfedacc2e8aad0ec292539aff3aaa5ae6a04d1c1c4680b3415fc470a5b4"
    },
    {
     "base": 118,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-118.pck",
-    "size": 11424896,
-    "sha256": "5225cf2adf2a907fd369529fe22ced00c0ba641c14774fbc280a4a735b21a4bd"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-118.pck",
+    "size": 30341600,
+    "sha256": "61ba6cd307d6199223e23240140a24da2701232944ae4fb02237f349a13834d5"
    },
    {
     "base": 119,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-119.pck",
-    "size": 11416544,
-    "sha256": "92c4c8bd1286294a03d8c9d18ba450f879fc0758db942171f545ec0bd6c6991b"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-119.pck",
+    "size": 30333216,
+    "sha256": "ae2b1a73f66e58b4b122f49aed1aa9dc4567dabf9670649ab6332933c0f2ef97"
    },
    {
     "base": 120,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-120.pck",
-    "size": 11307648,
-    "sha256": "d067adf4ba6724f7bd07dba9f9fc1437fe4db5bff8cdc3245fad2e6b957c9a44"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-120.pck",
+    "size": 30224352,
+    "sha256": "135e8819bafefe7f29f8764fca870aca1ecedafcc3ca944dc98dbe5dded59b21"
    },
    {
     "base": 121,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-121.pck",
-    "size": 280032,
-    "sha256": "a5d843f5ddf10fb219f503aa9dfead5284accbb0bf7df810161e085f7f14996e"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-121.pck",
+    "size": 19323136,
+    "sha256": "978c5705849b89c7a5e4f499dfa631ccfdc25e87d268707c73b3ca4a30741bc6"
    },
    {
-    "base": 100,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-100.pck",
-    "size": 95323488,
-    "sha256": "a0f67cc64c79b78af261f8626d44faf615560bb34555b024dde93a56b063f38d"
-   },
-   {
-    "base": 102,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-122-from-102.pck",
-    "size": 94785568,
-    "sha256": "2003d5fbe88abad6d6f2f92b85837ffff607cf643bf85fcf26c656f8035b05a4"
+    "base": 122,
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/pc-123-from-122.pck",
+    "size": 19323136,
+    "sha256": "1460cec8431fd7ca04d738b4797b7f80f6ef4d5114e4ca9ab9f49aa2d584a2e2"
    }
   ]
  },
  "android": {
   "patches": [
    {
-    "base": 108,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-108.pck",
-    "size": 101225216,
-    "sha256": "6ba8755dba57480853f60c63250b52dc3c6763ed6d6d9153f9aacb32ef892d45"
-   },
-   {
-    "base": 109,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-109.pck",
-    "size": 96778848,
-    "sha256": "041529e426b8c9c54c3f126042c8541bd801af7cf39613192ce197a4954dafb4"
-   },
-   {
-    "base": 110,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-110.pck",
-    "size": 96737920,
-    "sha256": "43cab63048b4bea39b5deeccdcb0e56d7f7cc9a6db297d16f8681ddf2283d557"
-   },
-   {
-    "base": 111,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-111.pck",
-    "size": 96612768,
-    "sha256": "43c6f1bad4e5d28797aaf3746ae9e8f77d7ffea2afb92faa14158ab56d4bfb5f"
-   },
-   {
-    "base": 112,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-112.pck",
-    "size": 96551808,
-    "sha256": "58990b354338a2efec4ad2d67ecc76139b9b6b13daff3f673196d573490bf472"
-   },
-   {
     "base": 113,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-113.pck",
-    "size": 83673632,
-    "sha256": "7cc2fa4350e64095cb4582ad151d46c288a647f1a56dc16974d267ed2bf17ebc"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-113.pck",
+    "size": 102590304,
+    "sha256": "7ad79fd6c302c91c010067f8c2177f32bd341e5d8a36398f3c70f1cbe3701e01"
    },
    {
     "base": 114,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-114.pck",
-    "size": 11522912,
-    "sha256": "bd2ccc01d3a52fd845c85211e3ec16217b30a628d9385482c65016e71c4cf810"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-114.pck",
+    "size": 30439584,
+    "sha256": "e77b6c68a27a2cb0813b52b6f781f159ef86118a6e7ff4dc60f3ec48f3f5ab80"
    },
    {
     "base": 115,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-115.pck",
-    "size": 11433120,
-    "sha256": "53c192a37f8a460835549b052be3003bf6fc8bdbd3c6f329cf8b20d128c4f96d"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-115.pck",
+    "size": 30349792,
+    "sha256": "eb03f92c9c31ee0152a7a2d41476f21846c061883399b25b17016f134970c973"
    },
    {
     "base": 116,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-116.pck",
-    "size": 11424960,
-    "sha256": "e6001f1da03cd91e975061d2aa561d20a5e93d21e6416f6a67a7729e00067833"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-116.pck",
+    "size": 30341600,
+    "sha256": "c0060357b8c5af33a07eb30c4994f91d27d59312ac6a27dcc667458a5d2ec827"
    },
    {
     "base": 117,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-117.pck",
-    "size": 11424960,
-    "sha256": "aebca7d88771ae1fa4245f00d5f25e5e587f813dcc5e32039e0d870286d05cdf"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-117.pck",
+    "size": 30341600,
+    "sha256": "68543fe11a97ecbb8112fd5f8c523c275fcc42e3e0761c3806aa0e5d4beef7d2"
    },
    {
     "base": 118,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-118.pck",
-    "size": 11424960,
-    "sha256": "5103982b80a4bff15f13608885760d2926c757d674feac64182dde3a37b4180d"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-118.pck",
+    "size": 30341600,
+    "sha256": "eab385f7a415554db93bca85a87371f8aead5e0302b94a88beefe85e52654d8a"
    },
    {
     "base": 119,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-119.pck",
-    "size": 11416576,
-    "sha256": "7edcd74a5e80e57f0bd22e0c20b59943f66296ef611f3a9984764aacea18b279"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-119.pck",
+    "size": 30333216,
+    "sha256": "117acc812ca773f8c4d6f0b8cfeb6b0991b81e5b5c14ce19e795ac7d56550537"
    },
    {
     "base": 120,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-120.pck",
-    "size": 11307680,
-    "sha256": "835483c2982c1aeaa7bedb42964bbea4e0ee9048a6d6b337dfa47bd4efc6c88d"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-120.pck",
+    "size": 30224352,
+    "sha256": "2eef04e5733e882a094206e3676c91ccfa65dc12ba8186b40e374a2be1feb034"
    },
    {
     "base": 121,
-    "build": 122,
-    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-122-from-121.pck",
-    "size": 280032,
-    "sha256": "d35c3e5467d855faae108a6fbdda6aff7b030a48ba2f7cfcee6af66fe7664cfb"
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-121.pck",
+    "size": 19323136,
+    "sha256": "2ec2a96b00692ba3f05f079fb9363a225bb9b344ce8a97f0fd3477910dcbf339"
+   },
+   {
+    "base": 122,
+    "build": 123,
+    "url": "https://raw.githubusercontent.com/gusasangi-lang/power-of-unity-updates/main/files/android-123-from-122.pck",
+    "size": 19323136,
+    "sha256": "365f264265c428c5d1ea492866054495b19d509cd29f5c4fddc4de064fdd8836"
    }
   ]
  }
