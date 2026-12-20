@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.21 (build 121) - 2026-12-20
+
+- Easier touch controls: tap a card and its actions appear beside it, so you always play the one you mean.
+- Rock-paper-scissors now has the original screens of Yugi's, Kaiba's and Joey's games, depending on your opponent.
+- More touches from the original games in duels: action icons, link markers, dice and coin effects, and the stat that counts is highlighted.
+- Clearer attack targets, banished cards split into face-up and face-down, and shuffling and duel banners in your language.
+
 ## Beta 1.0.20 (build 120) - 2026-12-19
 
 - The Simulator is easier to use: one chain button with three settings, a quicker card list with more ways to search, and Test Hand right in the Deck Editor.
