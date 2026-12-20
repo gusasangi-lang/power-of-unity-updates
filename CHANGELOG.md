@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.22 (build 122) - 2026-12-20
+
+- Simpler touch controls: the action list shows just the actions, and cards with only one action, like attacking, play on a second tap without a list.
+
 ## Beta 1.0.21 (build 121) - 2026-12-20
 
 - Easier touch controls: tap a card and its actions appear beside it, so you always play the one you mean.
