@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.25 (build 125) - 2026-12-21
+
+- New main menu art.
+- Smoother duels: card pictures now load in the background.
+- The attack sound plays at the right moment.
+- The opponent screen no longer shifts when you point at cards.
+- Opponents no longer announce position changes made by card effects.
+
 ## Beta 1.0.24 (build 124) - 2026-12-20
 
 - New main menu art.
