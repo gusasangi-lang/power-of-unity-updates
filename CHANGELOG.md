@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.32 (build 132) - 2026-12-21
+
+- Phones: golden Egyptian columns beside the title screen.
+- The version, What's New and Report a bug buttons are easier to tap.
+
 ## Beta 1.0.31 (build 131) - 2026-12-21
 
 - Battle: the destroyed monster now shakes when the attack hits, not when it explodes.
