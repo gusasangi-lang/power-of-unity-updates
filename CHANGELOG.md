@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.26 (build 126) - 2026-12-21
+
+- Phones: duels can now be played with the phone held upright (turn it on in Options).
+- Tag Duels run more smoothly, and each partner's picture shows on their turn.
+
 ## Beta 1.0.25 (build 125) - 2026-12-21
 
 - New main menu art.
