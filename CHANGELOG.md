@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.29 (build 129) - 2026-12-21
+
+- Monsters Special Summoned together no longer stay see-through for a while.
+
 ## Beta 1.0.28 (build 128) - 2026-12-21
 
 - Cards destroyed by effects now break into pieces, as in the original games.
