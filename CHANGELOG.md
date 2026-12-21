@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.31 (build 131) - 2026-12-21
+
+- Battle: the destroyed monster now shakes when the attack hits, not when it explodes.
+- Phones held upright: tap any card you can see to view it.
+
 ## Beta 1.0.30 (build 130) - 2026-12-21
 
 - Monsters destroyed in battle now shake when the attack hits, as in the original games.
