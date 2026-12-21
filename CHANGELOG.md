@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.30 (build 130) - 2026-12-21
+
+- Monsters destroyed in battle now shake when the attack hits, as in the original games.
+
 ## Beta 1.0.29 (build 129) - 2026-12-21
 
 - Monsters Special Summoned together no longer stay see-through for a while.
