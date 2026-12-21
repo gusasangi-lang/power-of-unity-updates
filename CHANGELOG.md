@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.28 (build 128) - 2026-12-21
+
+- Cards destroyed by effects now break into pieces, as in the original games.
+- Phones: marked cards are picked with one tap, and held upright the action list opens above the hand card.
+- Monsters a card can't affect are no longer shown as unable to attack because of it.
+
 ## Beta 1.0.27 (build 127) - 2026-12-21
 
 - Phones: card actions open in a short list beside the card, which closes when you tap elsewhere.
