@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.27 (build 127) - 2026-12-21
+
+- Phones: card actions open in a short list beside the card, which closes when you tap elsewhere.
+- Monsters that can't attack are now shaded instead of framed.
+
 ## Beta 1.0.26 (build 126) - 2026-12-21
 
 - Phones: duels can now be played with the phone held upright (turn it on in Options).
