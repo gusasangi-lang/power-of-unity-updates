@@ -1,5 +1,18 @@
 # Changelog
 
+## Beta 1.0.34 (build 134) - 2026-12-22
+
+- Every Field Spell now has its own floor on the duel board.
+- Tributes and cards sent from the field to Summon a monster are easier to follow.
+- Direct damage plays like the original games: the hit, the opponent's reaction, then the Life Points drop.
+- With two copies of a card in hand, the one you pick is the one played.
+- Tidier Battle Log; on arena boards the Match score and countdowns to special victories have boxes of their own (click one to read its card).
+- Pile counts sit on small badges, card windows fit their cards, and the Options menu no longer shakes.
+- Many cards destroyed at once no longer sound louder.
+- The computer no longer speaks up again each time its own lasting cards work.
+- Shuffling a Deck now has a sound.
+- Kaiba, Joey and Yugi on the title screen look as sharp as the rest of the picture.
+
 ## Beta 1.0.33 (build 133) - 2026-12-21
 
 - Battles: attacked monsters react to the hit with a shake and a sound, as in the original games.
