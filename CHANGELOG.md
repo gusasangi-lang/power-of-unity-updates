@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.33 (build 133) - 2026-12-21
+
+- Battles: attacked monsters react to the hit with a shake and a sound, as in the original games.
+- The computer no longer reacts to harm from its own cards, or to its lasting cards working again.
+- Deck Editor: other artworks of a card count as the same card.
+- Card windows fit better and show how many cards they hold.
+- Title screen: the fan-project notice moved to the right.
+
 ## Beta 1.0.32 (build 132) - 2026-12-21
 
 - Phones: golden Egyptian columns beside the title screen.
