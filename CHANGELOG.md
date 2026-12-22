@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.40 (build 140) - 2026-12-23
+
+- Equip Cards strike their monster with the original games' animation.
+- Cards revealed from a hand turn over in that hand.
+- Every monster that can't attack is marked now.
+
 ## Beta 1.0.39 (build 139) - 2026-12-22
 
 - The higher Ascension levels are a real challenge now.
