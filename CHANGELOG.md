@@ -1,5 +1,19 @@
 # Changelog
 
+## Beta 1.0.36 (build 136) - 2026-12-22
+
+- On phones, card actions are shown as clear icons above the card.
+- When you choose from a revealed hand, you now see the cards you pick from.
+- Card choices open at the top of the screen; on phones you look at a card first, then confirm.
+- Cards sent from the Deck or discarded from the hand go to the Graveyard one at a time.
+- Damage numbers are no longer cut off on phones, and the side boxes line up.
+- Battle City: rest sites only heal; cards are taken out of your deck in shops.
+- Tapping a card in shops and lists shows it beside them, without an extra window.
+
+## Beta 1.0.35 (build 135) - 2026-12-22
+
+- Cards with another artwork now show that artwork on every device.
+
 ## Beta 1.0.34 (build 134) - 2026-12-22
 
 - Every Field Spell now has its own floor on the duel board.
