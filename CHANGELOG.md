@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.39 (build 139) - 2026-12-22
+
+- The higher Ascension levels are a real challenge now.
+- Stalling and milling decks wait for the higher ranks and never appear at the start of a climb.
+- Drafting has smaller sets with more different cards, stronger attacking sets and a new Magic set.
+- Music in the Duel vs Friend lobby.
+- In duels on phones, the Back button takes back a choice.
+
 ## Beta 1.0.38 (build 138) - 2026-12-22
 
 - Battle City is called Shadow Realm Ascent again, and every climb now has a new map with safe and risky roads.
