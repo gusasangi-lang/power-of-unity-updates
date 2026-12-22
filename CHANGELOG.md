@@ -1,5 +1,15 @@
 # Changelog
 
+## Beta 1.0.38 (build 138) - 2026-12-22
+
+- Battle City is called Shadow Realm Ascent again, and every climb now has a new map with safe and risky roads.
+- Many new passive items, cursed items and Curses, and a way to fuse two of your cards into a new one.
+- Start a climb with a deck you draft yourself or a random one. The starting decks are fairer.
+- New pictures for items and map signs, and music in the menus of both modes.
+- Computer opponents play smarter, and many of their decks suit them better.
+- Pressed Yes by mistake when responding? Right-click or Cancel now takes you back.
+- Fixed climbs that locked after leaving a duel, and text covering the score board.
+
 ## Beta 1.0.37 (build 137) - 2026-12-22
 
 - When you pick from your opponent's hand, their real hand turns over on the board and you pick there.
