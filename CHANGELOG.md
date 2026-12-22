@@ -1,5 +1,14 @@
 # Changelog
 
+## Beta 1.0.37 (build 137) - 2026-12-22
+
+- When you pick from your opponent's hand, their real hand turns over on the board and you pick there.
+- Fixed duels that could get stuck when several monsters were summoned at once.
+- Battle shakes follow the original games again.
+- Damage numbers from effects no longer cover monsters.
+- Card actions on phones are cleaner: just the icons.
+- The card you look at or choose has one clear frame.
+
 ## Beta 1.0.36 (build 136) - 2026-12-22
 
 - On phones, card actions are shown as clear icons above the card.
