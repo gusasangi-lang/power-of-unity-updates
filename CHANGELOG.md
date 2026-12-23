@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.41 (build 141) - 2026-12-23
+
+- Shadow Realm Ascent begins more gently, and its bosses grow stronger step by step.
+- Yubel's easiest decks put up a real fight now.
+
 ## Beta 1.0.40 (build 140) - 2026-12-23
 
 - Equip Cards strike their monster with the original games' animation.
