@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.42 (build 142) - 2026-12-23
+
+- In Shadow Realm Ascent, winning a duel no longer heals you, but rest sites heal more. Every deck starts with its own passive item, and bosses don't come back in the next act.
+- Shops there have more cards, and sometimes a really strong one.
+- Banished cards have their own place on the board, and targeted cards in the Graveyard show on top.
+- The computer picks better moments for cards that change a monster's ATK or DEF.
+- Sharper speech bubbles, and you can arrange the layers of your own duel scenes.
+
 ## Beta 1.0.41 (build 141) - 2026-12-23
 
 - Shadow Realm Ascent begins more gently, and its bosses grow stronger step by step.
