@@ -1,5 +1,14 @@
 # Changelog
 
+## Beta 1.0.44 (build 144) - 2026-12-23
+
+- Shadow Realm Ascent now has five acts instead of three, and the finals wait in the last one. A climb you have already started keeps its three acts.
+- Everyone starts a climb with a smaller deck, and your rivals' decks grow along the way just like yours.
+- A new passive item can change half of your deck at once, if you dare.
+- You begin a climb by choosing one of three random basic items, and the amounts on passive items are rounder.
+- Later duelists carry passive items too, and the computer takes yours into account. Click a duelist on the map to see who they are and what they carry.
+- The notice over a monster shows only what its ATK and DEF really gained or lost.
+
 ## Beta 1.0.43 (build 143) - 2026-12-23
 
 - In Shadow Realm Ascent, you now choose the passive item you start with. Rest sites work a little differently, and an item that was too strong is weaker.
