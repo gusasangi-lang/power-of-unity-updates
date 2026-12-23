@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.43 (build 143) - 2026-12-23
+
+- In Shadow Realm Ascent, you now choose the passive item you start with. Rest sites work a little differently, and an item that was too strong is weaker.
+- Mystery events and rest sites have their own illustrations, and cards you take out of your deck now break apart.
+- Passive items have new icons, and the frame shows how rare each one is.
+- The computer makes fewer bad plays, especially when it is already winning.
+- Everything you choose, can choose or point at is now marked in red, in duels and menus.
+
 ## Beta 1.0.42 (build 142) - 2026-12-23
 
 - In Shadow Realm Ascent, winning a duel no longer heals you, but rest sites heal more. Every deck starts with its own passive item, and bosses don't come back in the next act.
