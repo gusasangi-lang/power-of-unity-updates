@@ -1,5 +1,20 @@
 # Changelog
 
+## Beta 1.0.45 (build 145) - 2026-12-24
+
+- Winning a duel in Shadow Realm Ascent heals you a little again.
+- The notice about a choice names the player who made it, and you now also see what your opponent chose or declared.
+- On phones the Back button cancels a choice, so no button covers the card text.
+- The shop no longer flashes when you buy something.
+- A passive item you receive without choosing it is now shown in its own window.
+- ATK and DEF on the field keep their size when they change.
+- You can always say no to activating a card, also when another card has to do something at the same moment.
+- Opponents end their Battle Phase when you can't take damage and attacking would gain them nothing.
+- The cards you win at the end of a run can now be any cards, not only those from your deck.
+- The Fusion Summon scene darkens the whole screen.
+- When you are asked to activate a card, the question names the cards you can use at that moment.
+- On an upright phone the buttons beside a card in your hand always react to a tap.
+
 ## Beta 1.0.44 (build 144) - 2026-12-23
 
 - Shadow Realm Ascent now has five acts instead of three, and the finals wait in the last one. A climb you have already started keeps its three acts.
