@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.47 (build 147) - 2026-12-24
+
+- Duels have fewer short pauses, on PC and on phones.
+- The game no longer crashes when you leave a duel right after it starts.
+- The automatic check for new cards now waits until your duel is over.
+
 ## Beta 1.0.46 (build 146) - 2026-12-24
 
 - Opponents no longer attack a monster when there is nothing to gain from it.
