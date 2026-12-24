@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.48 (build 148) - 2026-12-25
+
+- Computer opponents use their cards more sensibly and waste fewer effects.
+- The starting decks of Shadow Realm Ascent are rebalanced, each closer to its duelist's theme.
+- Opponents in Shadow Realm Ascent play more varied decks that grow stronger as you climb.
+- The game no longer announces your own choices on screen, only your opponent's.
+
 ## Beta 1.0.47 (build 147) - 2026-12-24
 
 - Duels have fewer short pauses, on PC and on phones.
