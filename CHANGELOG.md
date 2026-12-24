@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.46 (build 146) - 2026-12-24
+
+- Opponents no longer attack a monster when there is nothing to gain from it.
+- Opponents strengthen a monster only when it helps them, or when their hand is too full anyway.
+- The sword no longer comes back on a monster that has already attacked.
+- Duels run more smoothly, above all on phones.
+
 ## Beta 1.0.45 (build 145) - 2026-12-24
 
 - Winning a duel in Shadow Realm Ascent heals you a little again.
