@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.50 (build 150) - 2026-12-25
+
+- You now choose the zone each card goes to. You can turn this off in Options.
+- The Chain setting now has Auto, On and Off, so you choose how often the game asks you to respond.
+- Cards you gain from events on the map are now shown to you, like items are.
+- The game asks less often whether you want to use cards that only change a monster's strength in battle.
+- Computer opponents no longer use cards that would mostly destroy their own monsters.
+
 ## Beta 1.0.49 (build 149) - 2026-12-25
 
 - Computer opponents no longer summon monsters that would destroy themselves right away.
