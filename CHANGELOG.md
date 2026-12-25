@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.49 (build 149) - 2026-12-25
+
+- Computer opponents no longer summon monsters that would destroy themselves right away.
+- Fixed a Tribute Summoned monster sometimes turning invisible for a moment.
+
 ## Beta 1.0.48 (build 148) - 2026-12-25
 
 - Computer opponents use their cards more sensibly and waste fewer effects.
