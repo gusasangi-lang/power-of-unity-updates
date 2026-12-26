@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.52 (build 152) - 2026-12-26
+
+- Tag Duels in Shadow Realm Ascent are played as in the anime: all four duelists have their own field and Life Points, and you choose whom to challenge.
+- All four fields are shown on one table, also on an upright phone.
+- The name plates turn over to show who is playing.
+- Duels on an upright phone look sharper.
+- Computer opponents use Field Spells better.
+
 ## Beta 1.0.51 (build 151) - 2026-12-26
 
 - Computer opponents are smarter: they think their plays through first and can find clever uses for cards that look bad at first.
