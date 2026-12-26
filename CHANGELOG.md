@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.51 (build 151) - 2026-12-26
+
+- Computer opponents are smarter: they think their plays through first and can find clever uses for cards that look bad at first.
+- Computer opponents no longer give your monsters equipment that only helps you.
+- The new buttons in a duel's options now match the look of the board.
+
 ## Beta 1.0.50 (build 150) - 2026-12-25
 
 - You now choose the zone each card goes to. You can turn this off in Options.
