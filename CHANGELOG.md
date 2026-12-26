@@ -1,5 +1,13 @@
 # Changelog
 
+## Beta 1.0.53 (build 153) - 2026-12-26
+
+- All Tag Duels can now be played by the anime rules or the official rules.
+- A friend can join your Tag Duel as your partner or as an opponent.
+- By the anime rules you can use cards on both opponents and attack both in the same turn: just choose a target on either field.
+- The Life Points of the duelists who wait are always in sight, and the name plates turn over more smoothly.
+- Backgrounds fit the four fields.
+
 ## Beta 1.0.52 (build 152) - 2026-12-26
 
 - Tag Duels in Shadow Realm Ascent are played as in the anime: all four duelists have their own field and Life Points, and you choose whom to challenge.
