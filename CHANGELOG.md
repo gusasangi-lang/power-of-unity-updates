@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.55 (build 155) - 2026-12-27
+
+- Duels run smoother and respond faster, most of all on phones.
+- No more freezes when the turn changes in Tag Duels.
+
 ## Beta 1.0.54 (build 154) - 2026-12-26
 
 - On an upright phone, the menu under your Life Points can be minimized.
