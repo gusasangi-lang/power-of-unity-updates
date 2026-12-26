@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.54 (build 154) - 2026-12-26
+
+- On an upright phone, the menu under your Life Points can be minimized.
+- The Tag Duel board is centered on an upright phone.
+- Tidier name plates in Tag Duels.
+- The buttons for banished cards match each other.
+
 ## Beta 1.0.53 (build 153) - 2026-12-26
 
 - All Tag Duels can now be played by the anime rules or the official rules.
