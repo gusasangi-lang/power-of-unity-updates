@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.57 (build 157) - 2026-12-28
+
+- Duels move faster: the computer no longer keeps you waiting between actions, above all on phones.
+
 ## Beta 1.0.56 (build 156) - 2026-12-27
 
 - Tag Duels follow the full rules: you and your partner play as one team, cards reach both opponents, and everyone can respond. This part needs the new full version of the game.
