@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.56 (build 156) - 2026-12-27
+
+- Tag Duels follow the full rules: you and your partner play as one team, cards reach both opponents, and everyone can respond. This part needs the new full version of the game.
+- Tag Duels: your team is blue, the opponents are red, and whoever plays is on top.
+
 ## Beta 1.0.55 (build 155) - 2026-12-27
 
 - Duels run smoother and respond faster, most of all on phones.
