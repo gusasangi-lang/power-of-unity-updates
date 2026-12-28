@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.60 (build 160) - 2026-12-28
+
+- Opponents' reactions stay on screen as long as in the original games.
+- Arcade starting decks are back to what they were.
+
 ## Beta 1.0.59 (build 159) - 2026-12-28
 
 - Duels flow better: shorter pauses between phases, summons and damage, closer to the original games.
