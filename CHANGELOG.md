@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.59 (build 159) - 2026-12-28
+
+- Duels flow better: shorter pauses between phases, summons and damage, closer to the original games.
+
 ## Beta 1.0.58 (build 158) - 2026-12-28
 
 - Animations play in the right order and at their usual speed again: a card reaches the field before its summon effect.
