@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.61 (build 161) - 2026-12-28
+
+- Card pools have new names: Power of Chaos, Pre Synchro and Full Restricted.
+- The computer keeps its defensive monsters in Defense Position.
+
 ## Beta 1.0.60 (build 160) - 2026-12-28
 
 - Opponents' reactions stay on screen as long as in the original games.
