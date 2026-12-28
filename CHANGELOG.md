@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.58 (build 158) - 2026-12-28
+
+- Animations play in the right order and at their usual speed again: a card reaches the field before its summon effect.
+
 ## Beta 1.0.57 (build 157) - 2026-12-28
 
 - Duels move faster: the computer no longer keeps you waiting between actions, above all on phones.
