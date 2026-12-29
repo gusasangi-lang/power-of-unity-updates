@@ -1,5 +1,22 @@
 # Changelog
 
+## Beta 1.0.66 (build 166) - 2026-12-29
+
+- Tag Duels for up to four players: put friends and the AI in any chair.
+- Field Spells change the arena with light, sound and their name.
+- Every arena has a frame of its own.
+- New languages: Dutch and Bulgarian.
+- Card pools: classic formats to choose from, and Power of Chaos as in the original games, reworked, or put together by you.
+- Options: single cards can be left out or allowed.
+- A new loading screen.
+
+## Beta 1.0.65 (build 165) - 2026-12-29
+
+- New languages: Ukrainian, Turkish, Vietnamese, Indonesian, Thai, Arabic and Traditional Chinese. Lithuanian is no longer included.
+- Deck names are translated.
+- Main menu: a new Extras page with your statistics, achievements and replays.
+- Tag Duel: a clearer setup screen.
+
 ## Beta 1.0.64 (build 164) - 2026-12-29
 
 - Sealed Duels: bigger packs, and the cards turn over one by one.
