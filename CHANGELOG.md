@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.67 (build 167) - 2026-12-29
+
+- The Forbidden cards list shows only the Forbidden cards of your card pool.
+- New custom list: choose how many copies of each card a deck may have.
+
 ## Beta 1.0.66 (build 166) - 2026-12-29
 
 - Tag Duels for up to four players: put friends and the AI in any chair.
