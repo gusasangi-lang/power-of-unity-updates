@@ -1,5 +1,28 @@
 # Changelog
 
+## Beta 1.0.63 (build 163) - 2026-12-29
+
+- New mode: Sealed Duels. Open packs, build a deck from them and duel.
+- Easier duels with a friend: room codes, and games on your network are found by themselves.
+- Classic duel formats: GOAT and Edison.
+- Choose the text size in the Options.
+- Bring over your cards and decks from the original Power of Chaos games.
+- The Forbidden list is up to date.
+- The Colosseum is shorter.
+- A tidier Deck Editor in every language.
+
+## Beta 1.0.62 (build 162) - 2026-12-29
+
+- An interrupted duel can be continued from the main menu.
+- New: achievements with card rewards, and statistics of your duels.
+- Save your profile to a file and load it on another device.
+- Deck Editor: undo, redo and favourite cards.
+- Controller support, vibration and colours for colour-blind players.
+- Questions in a duel show the cards they are about.
+- New boards and coins, and short lessons after the Tutorial.
+- On phones, each card pool is explained while you choose.
+- The computer plays better, and Shadow Realm Ascent is fairer.
+
 ## Beta 1.0.61 (build 161) - 2026-12-28
 
 - Card pools have new names: Power of Chaos, Pre Synchro and Full Restricted.

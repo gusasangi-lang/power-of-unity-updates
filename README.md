@@ -10,6 +10,9 @@ main menu > the version in the bottom-left corner (What's New), or Options > Gam
   newest and where its update file is.
 - Update files (`files/`) only contain the parts of the game that changed. The full game is not
   hosted here.
+- **The game says it needs the full download?** Your version is too old for a small update. Get the
+  newest full version from where you got the game, and install it over the old one: your profile,
+  cards and decks stay.
 - [CHANGELOG.md](CHANGELOG.md) lists what changed in each version.
 - Found a bug? Use **Report a bug** on the game's main menu, or open an
   [issue](../../issues/new?labels=bug) with your game version (shown on the main menu).
