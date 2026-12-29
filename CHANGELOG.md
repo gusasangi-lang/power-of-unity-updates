@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.64 (build 164) - 2026-12-29
+
+- Sealed Duels: bigger packs, and the cards turn over one by one.
+- After the last pack, the highlights show your best cards.
+
 ## Beta 1.0.63 (build 163) - 2026-12-29
 
 - New mode: Sealed Duels. Open packs, build a deck from them and duel.
