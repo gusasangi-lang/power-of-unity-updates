@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.69 (build 169) - 2026-12-30
+
+- The starting decks in Arcade are better balanced.
+- A Field Spell's name stays long enough to be read.
+- A Marathon ends as soon as it is decided.
+- Every card you choose is heard, and the hand on PC no longer changes over buttons.
+
 ## Beta 1.0.68 (build 168) - 2026-12-30
 
 - The game no longer stands still when you leave the tutorial.
