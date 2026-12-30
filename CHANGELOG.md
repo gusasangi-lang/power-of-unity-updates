@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.71 (build 171) - 2026-12-30
+
+- Auto chain no longer asks about cards that could only hit your own.
+- The card under the pointer is highlighted in every duel window.
+- The hand's wave shows only for a click on nothing, and the banished buttons have a softer shadow.
+
 ## Beta 1.0.70 (build 170) - 2026-12-30
 
 - On PC the hand is now the mouse pointer on every screen.
