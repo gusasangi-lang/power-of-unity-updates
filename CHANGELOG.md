@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.68 (build 168) - 2026-12-30
+
+- The game no longer stands still when you leave the tutorial.
+- The hand on PC shows your clicks, as in the original games.
+- Choices on the board can be cancelled with a right-click or Esc on PC.
+- Many more card texts in the game's languages.
+
 ## Beta 1.0.67 (build 167) - 2026-12-29
 
 - The Forbidden cards list shows only the Forbidden cards of your card pool.
