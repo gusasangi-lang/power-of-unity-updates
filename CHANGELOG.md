@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.72 (build 172) - 2026-12-30
+
+- Many more achievements, and a button to collect all rewards at once.
+- Winning a Match or a Marathon is worth more.
+- Colosseum and Sealed Duels open as you progress, and Sealed decks can be built by drag and drop.
+
 ## Beta 1.0.71 (build 171) - 2026-12-30
 
 - Auto chain no longer asks about cards that could only hit your own.
