@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.70 (build 170) - 2026-12-30
+
+- On PC the hand is now the mouse pointer on every screen.
+- The opponent screen shows more clearly who comes next.
+- Many more card texts are translated in the languages without official ones.
+
 ## Beta 1.0.69 (build 169) - 2026-12-30
 
 - The starting decks in Arcade are better balanced.
