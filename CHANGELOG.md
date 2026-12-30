@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.74 (build 174) - 2026-12-31
+
+- Smoother outlines around the duelists.
+- "Back to menu" always opens the first menu.
+- The Deck Editor no longer reports a card you own as missing.
+
 ## Beta 1.0.73 (build 173) - 2026-12-31
 
 - Banished cards are shown before they go, and a text asks you to choose the monster to attack.
