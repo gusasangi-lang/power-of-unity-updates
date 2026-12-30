@@ -1,5 +1,11 @@
 # Changelog
 
+## Beta 1.0.73 (build 173) - 2026-12-31
+
+- Banished cards are shown before they go, and a text asks you to choose the monster to attack.
+- Chain: Auto no longer asks twice about the same attack.
+- Even voice volume and a hand pointer true to the original.
+
 ## Beta 1.0.72 (build 172) - 2026-12-30
 
 - Many more achievements, and a button to collect all rewards at once.
