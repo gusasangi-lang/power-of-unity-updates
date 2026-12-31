@@ -1,5 +1,10 @@
 # Changelog
 
+## Beta 1.0.76 (build 176) - 2026-12-31
+
+- Espa Roba joins Shadow Realm Ascent.
+- "Load from a file" for your profile is now called "Load profile".
+
 ## Beta 1.0.75 (build 175) - 2026-12-31
 
 - A new profile now chooses its card pool.
