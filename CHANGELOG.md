@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.77 (build 177) - 2026-12-31
+
+- Shadow Realm Ascent: smaller packs, and your Fusion Monsters show while you build your deck.
+- The computer remembers face-down cards it has seen, and no longer destroys its own Spells and Traps.
+- Bakura's speech bubbles and voice lines are fixed.
+- A new sound for opening packs and clearer profile buttons.
+
 ## Beta 1.0.76 (build 176) - 2026-12-31
 
 - Espa Roba joins Shadow Realm Ascent.
