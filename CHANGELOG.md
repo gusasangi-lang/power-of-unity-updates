@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.75 (build 175) - 2026-12-31
+
+- A new profile now chooses its card pool.
+- With Power of Chaos you can start with the original games' own decks.
+- The shop in Shadow Realm Ascent now sells card packs.
+- Shadow Realm Ascent: more duelists to climb with, and every climb starts with a new deck you build from packs.
+
 ## Beta 1.0.74 (build 174) - 2026-12-31
 
 - Smoother outlines around the duelists.
