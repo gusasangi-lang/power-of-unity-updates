@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.78 (build 178) - 2026-12-31
+
+- The profile button that brings in your cards from the original games has a clearer name.
+
 ## Beta 1.0.77 (build 177) - 2026-12-31
 
 - Shadow Realm Ascent: smaller packs, and your Fusion Monsters show while you build your deck.
