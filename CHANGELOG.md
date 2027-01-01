@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.79 (build 179) - 2027-01-01
+
+- Card descriptions are now translated in every language. Many are machine translations and may read roughly.
+
 ## Beta 1.0.78 (build 178) - 2026-12-31
 
 - The profile button that brings in your cards from the original games has a clearer name.
