@@ -1,5 +1,9 @@
 # Changelog
 
+## Beta 1.0.81 (build 181) - 2027-01-02
+
+- New option: fewer reaction pictures, so you can follow the board.
+
 ## Beta 1.0.80 (build 180) - 2027-01-01
 
 - The computer plays some cards more sensibly.
