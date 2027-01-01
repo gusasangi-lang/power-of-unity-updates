@@ -1,5 +1,15 @@
 # Changelog
 
+## Beta 1.0.80 (build 180) - 2027-01-01
+
+- The computer plays some cards more sensibly.
+- Reaction pictures no longer hide what happens on the board.
+- Starting decks have been rebalanced.
+- The Simulator now opens after some progress in the Arcade.
+- Shadow Realm Ascent now shows the best cards from your opening packs.
+- Cards can be sorted by newest.
+- Pegasus moves his mouth again in the end scenes.
+
 ## Beta 1.0.79 (build 179) - 2027-01-01
 
 - Card descriptions are now translated in every language. Many are machine translations and may read roughly.
