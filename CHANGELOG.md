@@ -1,5 +1,12 @@
 # Changelog
 
+## Beta 1.0.82 (build 182) - 2027-01-02
+
+- The deck screen shows your Fusion Deck on its own.
+- The automatic deck builder makes better decks.
+- Buttons have new colours and icons.
+- A small change to one duelist's starting cards.
+
 ## Beta 1.0.81 (build 181) - 2027-01-02
 
 - New option: fewer reaction pictures, so you can follow the board.
